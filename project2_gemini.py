@@ -23,8 +23,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 # ==========================================
 
 st.set_page_config(
-    page_title="My LLM App",
-    page_icon="🤖",
+    page_title="Project 2 Gemini",
+    page_icon="",
     layout="wide"
 )
 
